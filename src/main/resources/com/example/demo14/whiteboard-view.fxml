@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.canvas.Canvas?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ColorPicker?>
+<?import javafx.scene.control.ToolBar?>
+<?import javafx.scene.layout.BorderPane?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.demo14.WhiteboardController">
+
+    <top>
+        <ToolBar>
+            <ColorPicker fx:id="colorPicker"/>
+            <Button text="Clear" onAction="#onClear"/>
+            <Button text="Add Text" onAction="#onAddText"/>
+            <Button text="Add Image" onAction="#onAddImage"/>
+            <Button text="Add Video" onAction="#onAddVideo"/>
+            <Button text="Save" onAction="#onSave"/>
+        </ToolBar>
+    </top>
+
+    <center>
+        <Canvas fx:id="canvas" width="800" height="600"/>
+    </center>
+
+</BorderPane>
